@@ -1,0 +1,1 @@
+![App Output](Screenshots/Output.jpg)
